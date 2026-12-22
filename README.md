@@ -1,32 +1,31 @@
 # Verilog Portfolio
 
-This Verilog portfolio demonstrates the fundamentals of digital logic design, simulation, and synthesis.
+This Verilog portfolio documents my journey learning digital logic design, simulation, and synthesis using Verilog HDL.
 
-I created this repository to document my journey learning HDL concepts, digital logic design, and the workflow necessary to successfully develop and test digital circuit designs. I want to create a practical development environment for compiling, simulating, and verifying digital designs using the OSS CAD Suite.
+I created this repository to document the HDL concepts, digital logic principles, and development workflow required to successfully design, compile, simulate, and verify digital circuits. A major focus of this portfolio is building a practical development environment using the OSS CAD Suite and learning how the supporting tools work together. 
 
-In addition, I hope that my journey will be a useful resource for other electrical engineering students who are beginning to learn HDL and want to avoid spending hours debugging toolchain and environment setup issues.
+I also hope that my learning journey can serve as a useful resource for other electrical engineering students who are beginning to learn Verilog and want to avoid spending hours troubleshooting toolchain and environment setup issues.
 
 ## Repository Reorganization
 
-This repository has been reorganized to improve consistency, readability, and the overall learning experience.
+When I first created this repository, it was a collection of logic gate projects. As the repository grew, I realized it did not provide a clear learning path. As a result, I reorganized the repository to better reflect the way I learned the material and present concepts in a more structured and consistent manner.
 
-When I first launched this repository, it primarily served as a collection of logic gate projects and did not provide a clear learning path for students. As the repository grew, I redesigned it from a simple gate collection into a learning-oriented resource.
-
-The new layout follows the logical progression I learned in my Digital Logic Fundamentals course, making it easier for students to build foundational knowledge step by step. Instead of organizing projects alphabetically, the repository now presents concepts in a structured learning sequence that more closely reflects how digital logic is typically taught.
+Rather than organizing projects alphabetically, concepts are presented in a sequence that closely reflects my own learning experience.
 
 Each project follows a consistent structure that includes:
 
-- README documentation
+- Project documentation (`README.md`)
 - Verilog source files (`src/`)
 - Testbenches (`tb/`)
-- Build automation (`makefile`)
+- Build automation (`Makefile`)
 - Waveform verification results
 
-Although GitHub displays files and folders alphabetically, every project contains the same core components to maintain consistency throughout the repository.
+Although GitHub displays files and folders alphabetically, every project follows the same structure to maintain consistency throughout the repository. I recommend reading each project's README before exploring the source code, testbench, or simulation results.
 
 This portfolio also includes documentation outlining how I configured my development environment, including Visual Studio Code and the OSS CAD Suite. 
 
-For setup instructions:
+## For setup instructions:
+
 - [Environment Setup](docs/01_environment_setup.md)
 - [Project Structure](docs/02_project_structure.md) 
 - [Makefile](docs/03_makefile_setup.md) 
@@ -40,9 +39,9 @@ The projects in this portfolio demonstrate:
 - Verilog HDL Development
 - Testbench Development
 - Simulation and Verification
-- Waveform Analysis and Debugging
+- Waveform Analysis with GTKWave
 - Engineering Documentation
-- Git and Version Control Workflows
+- Git and GitHub Workflows
 
 ## Projects
 
@@ -55,9 +54,10 @@ The projects in this portfolio demonstrate:
 - [x] NOR Gate
 - [x] XOR Gate
 - [x] XNOR Gate
+- [ ] Decoder
 - [ ] 2-to-1 Multiplexer
 - [ ] 4-to-1 Multiplexer
-- [ ] Decoder
+
 
 ## Toolchain
 

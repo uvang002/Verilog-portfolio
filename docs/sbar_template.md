@@ -59,6 +59,6 @@ What did I do to fix it?
 
 ---
 
-## Lessons Learned
+Lessons Learned
 
 - What concept, workflow, troubleshooting technique, or engineering principle did this reinforce?

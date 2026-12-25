@@ -37,6 +37,7 @@ The projects in this portfolio demonstrate:
 
 - Digital Logic Design
 - Verilog HDL Development
+
 - Testbench Development
 - Simulation and Verification
 - Waveform Analysis with GTKWave
@@ -54,10 +55,11 @@ The projects in this portfolio demonstrate:
 - [x] NOR Gate
 - [x] XOR Gate
 - [x] XNOR Gate
-- [ ] Decoder
-- [ ] 2-to-1 Multiplexer
-- [ ] 4-to-1 Multiplexer
-
+- [x] Decoder
+- [x] 2-to-1 Multiplexer
+- [ ] Half Adder
+- [ ] Full Adder
+- [ ] Comparator
 
 ## Toolchain
 

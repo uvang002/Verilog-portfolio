@@ -2,13 +2,13 @@
 
 ## Description
 
-The goal of this project is to demonstrate basic combinational logic by creating a decoder and verifying its behavior through simulation. A decoder is a circuit that converts n binary inputs into 2ⁿ unique outputs. The outputs are considered one-hot because one and only one output is high at a time. For this project, I will be implementing a 2-to-4 decoder using continuous assignment. 
+The goal of this project is to demonstrate basic combinational logic by creating a decoder. A decoder is a circuit that converts n binary inputs into 2ⁿ unique outputs. The outputs are considered one-hot because one and only one output is high at a time. For this project, I will be implementing a 2-to-4 decoder using continuous assignment. 
 
 ## Schematic
 
 2:4 Decoder
 
-![Decoder Schematic](<decoder_schematic.png>)
+![Encoder Schematic](<encoder_schematic.png>)
 
 ## Truth Table
 
@@ -35,7 +35,7 @@ I verified the Verilog implementation using a testbench, compiled the design wit
 
 ## Simulation Results
 
-The waveform below demonstrates a 2-to-4 decoder. Only one output is HIGH at a time, corresponding to the binary value of the two input bits. 
+The waveform below demonstrates a 4-to-2 encoder. Only one output is HIGH at a time, corresponding to the binary value of the two input bits. 
 
 Decoder waveform
 

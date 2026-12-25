@@ -3,7 +3,7 @@
 module decoder_tb;
     reg a_tb;
     reg b_tb;
-    reg [3:0] y_tb;
+    wire [3:0] y_tb;
 
     decoder dut (
         .a(a_tb),
@@ -15,6 +15,14 @@ module decoder_tb;
 
         $dumpfile("sim/wave.vcd");
         $dumpvars(0, decoder_tb);
+
+        // Display input and output values during simulation.
+        // Lint tool reported an UNUSEDSIGNAL warning because y_tb
+        // was connected to the decoder but was not being read.
+        // Adding $monitor resolves the warning without changing
+        // the circuit's behavior or simulation waveform.
+        $monitor("time=%0t a=%b b=%b y=%b",
+                 $time, a_tb, b_tb, y_tb);
 
         a_tb = 0;
         b_tb = 0;

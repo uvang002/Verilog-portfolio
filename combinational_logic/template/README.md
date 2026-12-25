@@ -4,6 +4,12 @@
 
 Describe the project
 
+## Schematic
+
+Name of project
+
+![Project Schematic](<Project.png>)
+
 ## Truth Table
 
 | a | b | y |
